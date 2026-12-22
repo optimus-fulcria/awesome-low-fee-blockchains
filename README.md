@@ -57,6 +57,14 @@ These blockchains offer truly feeless or near-zero fee transactions.
 - **Use Case:** DApps, content, USDT transfers
 - **Note:** Bandwidth/energy system. Free daily bandwidth allocation.
 
+### UMIQO (UMIQ)
+- **Average Fee:** $0.00 for standard public UMIQ transfers
+- **Consensus:** Stake-weighted validator quorum
+- **Finality:** One certified block (2-second default block interval, actual time varies)
+- **Website:** [umiqo.technology](https://umiqo.technology/)
+- **Use Case:** Peer-to-peer payments
+- **Note:** The [native transfer rules](https://github.com/UQOne/UMIQO/blob/805989a335837fe3640541d0e6726bdc39fc396c/pkg/core/transaction_verify.go#L69-L81) reject nonzero fees. Other operations have separate rules.
+
 ---
 
 ## Sub-Cent Fees ($0.001 - $0.01)
@@ -245,6 +253,7 @@ Ethereum scaling solutions with significantly lower fees than L1.
 | IOTA | $0.00 | 10s | 1,000+ | No |
 | EOS | ~$0.00 | 0.5s | 4,000 | No |
 | TRON | ~$0.00 | 3s | 2,000 | Partial |
+| UMIQO | $0.00 (public transfers) | 1 certified block | N/A | No |
 | Stellar | $0.000004 | 5s | 1,000 | No |
 | XRP | $0.00003 | 5s | 1,500 | No |
 | Harmony | $0.0001 | 2s | 2,000 | Yes |
